@@ -1,0 +1,1 @@
+{"name":"day2-api","version":"1.0.0","private":true,"type":"module","scripts":{"start":"node --env-file=.env server.js","start:cloud":"node server.js"},"engines":{"node":"24.x"},"dependencies":{"cors":"^2.8.6","express":"^5.2.1","express-rate-limit":"^8.7.6","mongoose":"^9.13.7"}}
